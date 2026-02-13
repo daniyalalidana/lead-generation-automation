@@ -1,0 +1,121 @@
+# ============================================================================
+# PORTFOLIO-READY .gitignore - Only source code, no generated files
+# ============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.Python
+.pyc
+.pyo
+.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+venv.bak/
+env.bak/
+
+# C++ Build Artifacts
+build/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-*
+
+# Logs (generated, not part of source)
+logs/
+*.log
+*.log.*
+
+# Generated Output Files (not portfolio)
+upwork_portfolio_final.csv
+upwork_portfolio.csv
+demo_results.csv
+test_results.csv
+*_results.csv
+*_output.csv
+
+# Test & Demo Files (not part of production showcase)
+test_*.py
+demo_*.py
+quick_demo.py
+test_sample*.csv
+demo_sample.csv
+benchmark_results.json
+
+# Data Files (use GitHub LFS or external repo for large files)
+dentist_leads_ny.csv
+dentist_leads_with_sites.csv
+premium_leads_preview.csv
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Playwright/Browser
+.playwright/
+chromium/
+firefox/
+webkit/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary
+*.tmp
+*.bak
+*.temp
+
+# Node (if using build tools)
+node_modules/
+package-lock.json
+
+# ============================================================================
+# KEEP FOR PORTFOLIO (explicitly not ignored)
+# ============================================================================
+# DO NOT ignore:
+# - *.py (core source files)
+# - *.md (documentation)
+# - *.cpp (C++ source)
+# - *.txt (requirements)
+# - *.json (config)
+# - *.sh (build scripts)
+# - .gitignore itself
